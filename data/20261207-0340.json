@@ -1,0 +1,616 @@
+{
+ "id": "20261207-0340",
+ "issued": "2026-12-07T03:40:00+09:00",
+ "no": "1",
+ "title_en": "JMA Short-Range Forecast Discussion No. 1 — issued 03:40 JST, 7 December 2026",
+ "by": "Gemini（gemini-3.8-flash）",
+ "sections": [
+  {
+   "heading": true,
+   "ja": "１．実況上の着目点",
+   "en": [
+    "1. Current Observation Points"
+   ],
+   "ja_parts": [
+    "１．実況上の着目点"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "① 500hPa 5700～5760mの強風軸に対応した前線が、華中から西日本～東日本太平洋岸を通って日本の東へのびており、前線上の低気圧が日本の東を東進している。",
+   "en": [
+    "(1) A frontal zone corresponding to the strong-wind axis (jet axis) at 5,700–5,760 m at 500 hPa extends from central China through western Japan and the Pacific coast of eastern Japan to east of Japan, and a low along the front is moving eastward to the east of Japan."
+   ],
+   "ja_parts": [
+    "① 500hPa 5700～5760mの強風軸に対応した前線が、華中から西日本～東日本太平洋岸を通って日本の東へのびており、前線上の低気圧が日本の東を東進している。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "② 亜熱帯高気圧の強い状態が継続。対応して、高気圧が日本のはるか東から日本の南へ張り出している。",
+   "en": [
+    "(2) The subtropical high continues to be strong.",
+    "Correspondingly, a high-pressure system is ridging from far east of Japan to south of Japan."
+   ],
+   "ja_parts": [
+    "② 亜熱帯高気圧の強い状態が継続。",
+    "対応して、高気圧が日本のはるか東から日本の南へ張り出している。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "③ 850hPaθe336K以上の下層暖湿気が、② の高気圧の縁を回って、東シナ海から① の前線や低気圧に向かって流入している。このため、大気の状態が非常に不安定となっており、対流雲が発達し、西日本では激しい雨を解析し、活発に発雷している。",
+   "en": [
+    "(3) Warm, moist air in the lower layers with θe exceeding 336 K at 850 hPa is flowing around the periphery of the anticyclone in (2) from the East China Sea toward the front and low in (1).",
+    "As a result, the atmosphere is extremely unstable, convective clouds are developing, heavy rain is analyzed in western Japan, and active lightning is occurring."
+   ],
+   "ja_parts": [
+    "③ 850hPaθe336K以上の下層暖湿気が、② の高気圧の縁を回って、東シナ海から① の前線や低気圧に向かって流入している。",
+    "このため、大気の状態が非常に不安定となっており、対流雲が発達し、西日本では激しい雨を解析し、活発に発雷している。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "２．主要じょう乱の予想根拠と防災事項を含む解説上の留意点",
+   "en": [
+    "2. Basis for Forecasting Major Disturbances and Key Explanatory Points on Disaster Prevention"
+   ],
+   "ja_parts": [
+    "２．主要じょう乱の予想根拠と防災事項を含む解説上の留意点"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "① 1項① の日本の東の低気圧は東進し、前線は8日にかけて西日本～東日本太平洋岸付近にほとんど停滞する見込み。上層の正渦度極大域に対応し、7日朝までに前線上の東シナ海で低気圧が発生し東進。8日にかけて、不明瞭化しながら西日本へ進む。8日朝までに前線上の関東の東で、低気圧が明瞭化する。その後、低気圧は発達しながら日本の東を東北東進し、前線は日本の南をゆっくり南下する。西～東日本では、1項③ の下層暖湿気の影響により、大気の非常に不安定な状態が続くため、雷を伴い非常に激しい～激しい雨が降って大雨となる所がある。東シナ海からの下層暖湿気の流入が続く九州を中心に長雨となり、総降水量が多くなる。東～西日本の上空850hPaには平年より10～15℃程度高い（12月としては記録的に高い）暖気が流れ込んでおり、秋雨の時期に匹敵する大雨となる可能性に留意。局地的には積乱雲が組織化する可能性にも留意。西日本では8日にかけて、土砂災害、低い土地の浸水、河川の増水に注意・警戒。東～西日本では8日にかけて、落雷、竜巻などの激しい突風、降ひょうに注意。北～東日本の多雪地では、高温と降雨の影響で雪解けの進む所がある。融雪やなだれにも注意。",
+   "en": [
+    "(1) The low east of Japan mentioned in Section 1 (1) will move eastward, and the front is expected to remain almost stationary near the Pacific coast of western to eastern Japan through the 8th.",
+    "In association with upper-level positive vorticity maxima, a low will develop along the front over the East China Sea by the morning of the 7th and move eastward.",
+    "Through the 8th, it will advance toward western Japan while becoming indistinct.",
+    "By the morning of the 8th, a low will become distinct east of Kanto along the front.",
+    "Thereafter, the low will move east-northeastward east of Japan while intensifying, and the front will slowly push southward to south of Japan.",
+    "In western to eastern Japan, due to the influence of warm, moist air in the lower layers mentioned in Section 1 (3), extremely unstable atmospheric conditions will persist, leading to very heavy to heavy rain accompanied by thunderstorms, resulting in localized heavy rainfall.",
+    "Prolonged rain will affect mainly Kyushu where the inflow of warm, moist air in the lower layers from the East China Sea continues, causing high total precipitation.",
+    "At 850 hPa over eastern to western Japan, warm air roughly 10–15°C higher than normal (record-breaking for December) is advecting in; note the potential for heavy rainfall comparable to the autumn rain season.",
+    "Also be mindful of the possibility of localized organization of cumulonimbus clouds.",
+    "In western Japan, watch for and be on high alert for landslides, inundation of low-lying areas, and river swelling through the 8th.",
+    "In eastern to western Japan, watch for lightning strikes, violent wind gusts such as tornadoes, and hail through the 8th.",
+    "In heavy-snow areas of northern to eastern Japan, snowmelt will progress in some places due to high temperatures and rainfall.",
+    "Also be alert to snowmelt and avalanches."
+   ],
+   "ja_parts": [
+    "① 1項① の日本の東の低気圧は東進し、前線は8日にかけて西日本～東日本太平洋岸付近にほとんど停滞する見込み。",
+    "上層の正渦度極大域に対応し、7日朝までに前線上の東シナ海で低気圧が発生し東進。",
+    "8日にかけて、不明瞭化しながら西日本へ進む。",
+    "8日朝までに前線上の関東の東で、低気圧が明瞭化する。",
+    "その後、低気圧は発達しながら日本の東を東北東進し、前線は日本の南をゆっくり南下する。",
+    "西～東日本では、1項③ の下層暖湿気の影響により、大気の非常に不安定な状態が続くため、雷を伴い非常に激しい～激しい雨が降って大雨となる所がある。",
+    "東シナ海からの下層暖湿気の流入が続く九州を中心に長雨となり、総降水量が多くなる。",
+    "東～西日本の上空850hPaには平年より10～15℃程度高い（12月としては記録的に高い）暖気が流れ込んでおり、秋雨の時期に匹敵する大雨となる可能性に留意。",
+    "局地的には積乱雲が組織化する可能性にも留意。",
+    "西日本では8日にかけて、土砂災害、低い土地の浸水、河川の増水に注意・警戒。",
+    "東～西日本では8日にかけて、落雷、竜巻などの激しい突風、降ひょうに注意。",
+    "北～東日本の多雪地では、高温と降雨の影響で雪解けの進む所がある。",
+    "融雪やなだれにも注意。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "② 2項① の前線付近では気圧の傾きが大きくなり、特に低気圧接近時を中心に、風が強く吹き、波が高くなる所がある。東～西日本では8日にかけて、北日本では8日は、強風や高波に注意。",
+   "en": [
+    "(2) Near the front mentioned in Section 2 (1), the pressure gradient will steepen, and winds will blow strongly with high waves in some areas, especially around the approach of the lows.",
+    "In eastern to western Japan through the 8th, and in northern Japan on the 8th, watch for strong winds and high waves."
+   ],
+   "ja_parts": [
+    "② 2項① の前線付近では気圧の傾きが大きくなり、特に低気圧接近時を中心に、風が強く吹き、波が高くなる所がある。",
+    "東～西日本では8日にかけて、北日本では8日は、強風や高波に注意。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "③ 南西諸島では、7日は1項② の高気圧圏内で晴れる所が多いが、8日にかけて南下する前線の影響で大気の状態が不安定となる所がある。南西諸島では8日は、落雷、突風、短時間強雨に注意。",
+   "en": [
+    "(3) In the Nansei Islands, it will be mostly sunny on the 7th within the high-pressure system mentioned in Section 1 (2), but the atmosphere will become unstable in some areas under the influence of the front pushing southward through the 8th.",
+    "In the Nansei Islands on the 8th, watch for lightning strikes, sudden wind gusts, and localized downpours."
+   ],
+   "ja_parts": [
+    "③ 南西諸島では、7日は1項② の高気圧圏内で晴れる所が多いが、8日にかけて南下する前線の影響で大気の状態が不安定となる所がある。",
+    "南西諸島では8日は、落雷、突風、短時間強雨に注意。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "３．数値予報資料解釈上の留意点",
+   "en": [
+    "3. Key Considerations in Interpreting NWP Guidance"
+   ],
+   "ja_parts": [
+    "３．数値予報資料解釈上の留意点"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "総観場はGSMを基本、量的予想や降水分布等はMSMやLFMも参考。",
+   "en": [
+    "The synoptic field is primarily based on the GSM, while quantitative precipitation forecasts and distribution also refer to the MSM and LFM."
+   ],
+   "ja_parts": [
+    "総観場はGSMを基本、量的予想や降水分布等はMSMやLFMも参考。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "４．防災関連事項",
+   "en": [
+    "4. Disaster Prevention Items"
+   ],
+   "ja_parts": [
+    "４．防災関連事項"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "[量的予報等] ① 雨量（06時からの24時間）：九州北部・九州南部100mm。② 波浪(明日まで)：伊豆諸島4、北海道・東北・北陸・東海・近畿・中国・四国・九州北部3m。",
+   "en": [
+    "[Quantitative Forecasts, etc.] (1) Precipitation (24 hours from 06:00 JST): 100 mm in northern Kyushu and southern Kyushu.",
+    "(2) Wave heights (through tomorrow): 4 m in Izu Islands; 3 m in Hokkaido, Tohoku, Hokuriku, Tokai, Kinki, Chugoku, Shikoku, and northern Kyushu."
+   ],
+   "ja_parts": [
+    "[量的予報等] ① 雨量（06時からの24時間）：九州北部・九州南部100mm。",
+    "② 波浪(明日まで)：伊豆諸島4、北海道・東北・北陸・東海・近畿・中国・四国・九州北部3m。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "５．全般気象解説情報発表の有無",
+   "en": [
+    "5. Schedule for Issuance of General Meteorological Information"
+   ],
+   "ja_parts": [
+    "５．全般気象解説情報発表の有無"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "「大雨・落雷・突風」を5時頃に発表予定。",
+   "en": [
+    "A bulletin regarding \"Heavy Rain, Lightning, and Gusty Winds\" is scheduled to be issued around 05:00 JST."
+   ],
+   "ja_parts": [
+    "「大雨・落雷・突風」を5時頃に発表予定。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "（注）量的な予報については、今後の状況により変化する場合がありますので、注意報・警報や全般気象情報等に記述する数値を利用願います。",
+   "en": [
+    "(Note) Quantitative forecasts are subject to change depending on evolving conditions; please refer to the specific values described in advisories, warnings, and general meteorological bulletins."
+   ],
+   "ja_parts": [
+    "（注）量的な予報については、今後の状況により変化する場合がありますので、注意報・警報や全般気象情報等に記述する数値を利用願います。"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "strong-wind axis",
+   "pos": "名詞句",
+   "ipa": "/strɔŋ wɪnd ˈæksɪs/",
+   "ja": "強風軸",
+   "ex": "A frontal zone corresponding to the strong-wind axis at 5,700–5,760 m at 500 hPa extends from central China",
+   "exja": "500hPa 5700～5760mの強風軸に対応した前線が、華中から…のびており"
+  },
+  {
+   "w": "subtropical high",
+   "pos": "名詞句",
+   "ipa": "/sʌbˈtrɑːpɪkəl haɪ/",
+   "ja": "亜熱帯高気圧",
+   "ex": "The subtropical high continues to be strong.",
+   "exja": "亜熱帯高気圧の強い状態が継続。"
+  },
+  {
+   "w": "ridge",
+   "pos": "動詞",
+   "ipa": "/rɪdʒ/",
+   "ja": "（高気圧が）張り出す",
+   "ex": "a high-pressure system is ridging from far east of Japan to south of Japan.",
+   "exja": "高気圧が日本のはるか東から日本の南へ張り出している。"
+  },
+  {
+   "w": "warm, moist air in the lower layers",
+   "pos": "名詞句",
+   "ipa": "/wɔːrm mɔɪst ɛr ɪn ðə ˈloʊər ˈleɪərz/",
+   "ja": "下層暖湿気",
+   "ex": "Warm, moist air in the lower layers with θe exceeding 336 K at 850 hPa is flowing",
+   "exja": "850hPaθe336K以上の下層暖湿気が…流入している。"
+  },
+  {
+   "w": "equivalent potential temperature",
+   "pos": "名詞句",
+   "ipa": "/ɪˈkwɪvələnt pəˈtɛnʃəl ˈtɛmpərətʃər/",
+   "ja": "相当温位（θe）",
+   "ex": "Warm, moist air in the lower layers with θe exceeding 336 K at 850 hPa",
+   "exja": "850hPaθe336K以上の下層暖湿気"
+  },
+  {
+   "w": "periphery",
+   "pos": "名詞",
+   "ipa": "/pəˈrɪfəri/",
+   "ja": "縁、周辺部",
+   "ex": "is flowing around the periphery of the anticyclone in (2)",
+   "exja": "② の高気圧の縁を回って…流入している。"
+  },
+  {
+   "w": "convective cloud",
+   "pos": "名詞句",
+   "ipa": "/kənˈvɛktɪv klaʊd/",
+   "ja": "対流雲",
+   "ex": "convective clouds are developing",
+   "exja": "対流雲が発達し"
+  },
+  {
+   "w": "lightning",
+   "pos": "名詞",
+   "ipa": "/ˈlaɪtnɪŋ/",
+   "ja": "発雷、雷、落雷",
+   "ex": "and active lightning is occurring.",
+   "exja": "活発に発雷している。"
+  },
+  {
+   "w": "major disturbance",
+   "pos": "名詞句",
+   "ipa": "/ˈmeɪdʒər dɪˈstɜːrbəns/",
+   "ja": "主要じょう乱",
+   "ex": "Basis for Forecasting Major Disturbances",
+   "exja": "主要じょう乱の予想根拠"
+  },
+  {
+   "w": "positive vorticity maximum",
+   "pos": "名詞句",
+   "ipa": "/ˈpɑːzətɪv vɔːrˈtɪsəti ˈmæksɪməm/",
+   "ja": "正渦度極大域",
+   "ex": "In association with upper-level positive vorticity maxima",
+   "exja": "上層の正渦度極大域に対応し"
+  },
+  {
+   "w": "indistinct",
+   "pos": "形容詞",
+   "ipa": "/ˌɪndɪˈstɪŋkt/",
+   "ja": "不明瞭な",
+   "ex": "while becoming indistinct.",
+   "exja": "不明瞭化しながら"
+  },
+  {
+   "w": "distinct",
+   "pos": "形容詞",
+   "ipa": "/dɪˈstɪŋkt/",
+   "ja": "明瞭な",
+   "ex": "a low will become distinct east of Kanto",
+   "exja": "関東の東で、低気圧が明瞭化する。"
+  },
+  {
+   "w": "push southward",
+   "pos": "動詞句",
+   "ipa": "/pʊʃ ˈsaʊθwərd/",
+   "ja": "南下する",
+   "ex": "the front will slowly push southward to south of Japan.",
+   "exja": "前線は日本の南をゆっくり南下する。"
+  },
+  {
+   "w": "prolonged rain",
+   "pos": "名詞句",
+   "ipa": "/prəˈlɔːŋd reɪn/",
+   "ja": "長雨",
+   "ex": "Prolonged rain will affect mainly Kyushu",
+   "exja": "九州を中心に長雨となり"
+  },
+  {
+   "w": "total precipitation",
+   "pos": "名詞句",
+   "ipa": "/ˈtoʊtəl prɪˌsɪpɪˈteɪʃən/",
+   "ja": "総降水量",
+   "ex": "causing high total precipitation.",
+   "exja": "総降水量が多くなる。"
+  },
+  {
+   "w": "autumn rain season",
+   "pos": "名詞句",
+   "ipa": "/ˈɔːtəm reɪn ˈsiːzən/",
+   "ja": "秋雨の時期",
+   "ex": "heavy rainfall comparable to the autumn rain season.",
+   "exja": "秋雨の時期に匹敵する大雨"
+  },
+  {
+   "w": "organize",
+   "pos": "動詞",
+   "ipa": "/ˈɔːrɡənaɪz/",
+   "ja": "組織化する",
+   "ex": "possibility of localized organization of cumulonimbus clouds.",
+   "exja": "局地的には積乱雲が組織化する可能性"
+  },
+  {
+   "w": "cumulonimbus cloud",
+   "pos": "名詞句",
+   "ipa": "/ˌkjuːmjəloʊˈnɪmbəs klaʊd/",
+   "ja": "積乱雲",
+   "ex": "organization of cumulonimbus clouds.",
+   "exja": "積乱雲が組織化する"
+  },
+  {
+   "w": "be on high alert for",
+   "pos": "動詞句",
+   "ipa": "/bi ɑːn haɪ əˈlɜːrt fɔːr/",
+   "ja": "警戒する",
+   "ex": "watch for and be on high alert for landslides, inundation of low-lying areas",
+   "exja": "土砂災害、低い土地の浸水…に注意・警戒。"
+  },
+  {
+   "w": "inundation of low-lying land",
+   "pos": "名詞句",
+   "ipa": "/ˌɪnʌnˈdeɪʃən ʌv loʊ ˈlaɪɪŋ lænd/",
+   "ja": "低い土地の浸水",
+   "ex": "inundation of low-lying areas, and river swelling",
+   "exja": "低い土地の浸水、河川の増水"
+  },
+  {
+   "w": "river swelling",
+   "pos": "名詞句",
+   "ipa": "/ˈrɪvər ˈswɛlɪŋ/",
+   "ja": "河川の増水",
+   "ex": "inundation of low-lying areas, and river swelling",
+   "exja": "低い土地の浸水、河川の増水"
+  },
+  {
+   "w": "violent wind gust",
+   "pos": "名詞句",
+   "ipa": "/ˈvaɪələnt wɪnd ɡʌst/",
+   "ja": "激しい突風",
+   "ex": "violent wind gusts such as tornadoes, and hail",
+   "exja": "竜巻などの激しい突風、降ひょう"
+  },
+  {
+   "w": "hail",
+   "pos": "名詞",
+   "ipa": "/heɪl/",
+   "ja": "降ひょう、ひょう",
+   "ex": "violent wind gusts such as tornadoes, and hail through the 8th.",
+   "exja": "激しい突風、降ひょうに注意。"
+  },
+  {
+   "w": "snowmelt",
+   "pos": "名詞",
+   "ipa": "/ˈsnoʊmɛlt/",
+   "ja": "融雪、雪解け",
+   "ex": "snowmelt will progress in some places due to high temperatures",
+   "exja": "高温と降雨の影響で雪解けの進む所がある。"
+  },
+  {
+   "w": "avalanche",
+   "pos": "名詞",
+   "ipa": "/ˈævəlæntʃ/",
+   "ja": "なだれ",
+   "ex": "Also be alert to snowmelt and avalanches.",
+   "exja": "融雪やなだれにも注意。"
+  },
+  {
+   "w": "pressure gradient",
+   "pos": "名詞句",
+   "ipa": "/ˈprɛʃər ˈɡreɪdiənt/",
+   "ja": "気圧の傾き（傾度）",
+   "ex": "the pressure gradient will steepen",
+   "exja": "気圧の傾きが大きくなり"
+  },
+  {
+   "w": "downpour",
+   "pos": "名詞",
+   "ipa": "/ˈdaʊnpɔːr/",
+   "ja": "短時間強雨、土砂降りの雨",
+   "ex": "watch for lightning strikes, sudden wind gusts, and localized downpours.",
+   "exja": "落雷、突風、短時間強雨に注意。"
+  },
+  {
+   "w": "synoptic field",
+   "pos": "名詞句",
+   "ipa": "/sɪˈnɑːptɪk fiːld/",
+   "ja": "総観場",
+   "ex": "The synoptic field is primarily based on the GSM",
+   "exja": "総観場はGSMを基本"
+  }
+ ],
+ "legend": [
+  [
+   "実況",
+   "解析時点の状況（analysis）"
+  ],
+  [
+   "FT12〜FT48",
+   "12〜48時間先の予想（forecast time）"
+  ],
+  [
+   "kt",
+   "ノット（knots）。風速の単位"
+  ],
+  [
+   "前線記号の黒塗り",
+   "FT24"
+  ],
+  [
+   "前線記号の白抜き",
+   "FT48"
+  ],
+  [
+   "実況",
+   "35kt"
+  ],
+  [
+   "FT30",
+   "30kt以下"
+  ],
+  [
+   "FT42",
+   "30kt以下"
+  ],
+  [
+   "FT36",
+   "35kt"
+  ],
+  [
+   "FT42",
+   "40kt"
+  ],
+  [
+   "FT48",
+   "45kt"
+  ]
+ ],
+ "ja_mismatch": [
+  "（注）量的な予報については、今後の状況により変化する場合があ"
+ ],
+ "times": [
+  0.0,
+  2.41,
+  25.69,
+  29.21,
+  35.68,
+  51.79,
+  63.01,
+  70.22,
+  83.9,
+  94.74,
+  99.67,
+  104.92,
+  114.26,
+  133.55,
+  144.67,
+  161.37,
+  167.88,
+  176.84,
+  185.0,
+  193.45,
+  196.52,
+  208.75,
+  216.32,
+  232.47,
+  239.3,
+  243.93,
+  254.79,
+  257.44,
+  270.05,
+  281.76,
+  286.55,
+  295.59
+ ],
+ "vtimes": [
+  [
+   0.0,
+   13.43
+  ],
+  [
+   13.73,
+   18.09
+  ],
+  [
+   18.39,
+   24.59
+  ],
+  [
+   24.89,
+   35.95
+  ],
+  [
+   36.25,
+   46.52
+  ],
+  [
+   46.82,
+   51.73
+  ],
+  [
+   52.03,
+   55.52
+  ],
+  [
+   55.82,
+   59.22
+  ],
+  [
+   59.52,
+   64.16
+  ],
+  [
+   64.46,
+   70.76
+  ],
+  [
+   71.06,
+   74.12
+  ],
+  [
+   74.42,
+   78.36
+  ],
+  [
+   78.66,
+   83.23
+  ],
+  [
+   83.53,
+   87.34
+  ],
+  [
+   87.64,
+   91.72
+  ],
+  [
+   92.02,
+   96.94
+  ],
+  [
+   97.24,
+   103.05
+  ],
+  [
+   103.35,
+   107.92
+  ],
+  [
+   108.22,
+   115.17
+  ],
+  [
+   115.47,
+   121.21
+  ],
+  [
+   121.51,
+   126.3
+  ],
+  [
+   126.6,
+   131.48
+  ],
+  [
+   131.78,
+   136.91
+  ],
+  [
+   137.21,
+   142.53
+  ],
+  [
+   142.83,
+   147.0
+  ],
+  [
+   147.3,
+   150.72
+  ],
+  [
+   151.02,
+   156.81
+  ],
+  [
+   157.11,
+   162.13
+  ]
+ ]
+}
