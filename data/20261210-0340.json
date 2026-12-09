@@ -1,0 +1,559 @@
+{
+ "id": "20261210-0340",
+ "issued": "2026-12-10T03:40:00+09:00",
+ "no": "1",
+ "title_en": "JMA Short-Range Forecast Discussion — issued 03:40 JST, 10 December 2026",
+ "by": "Gemini（gemini-3.8-flash）",
+ "sections": [
+  {
+   "heading": true,
+   "ja": "１．実況上の着目点",
+   "en": [
+    "1. Current Weather Highlights"
+   ],
+   "ja_parts": [
+    "１．実況上の着目点"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "① 低気圧が伊豆諸島の東海上を東進。低気圧からのびる前線は沖縄地方に達する。",
+   "en": [
+    "(1) A low-pressure system is moving eastward over the sea east of the Izu Islands.",
+    "A front extending from this low reaches the Okinawa region."
+   ],
+   "ja_parts": [
+    "① 低気圧が伊豆諸島の東海上を東進。",
+    "低気圧からのびる前線は沖縄地方に達する。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "② 東シナ海には500hPa5820m付近の正渦度域に対応して上中層雲を伴った厚い雲域が見られ、海上では発雷を伴って激しい雨を解析。",
+   "en": [
+    "(2) Over the East China Sea, a thick cloud area accompanied by upper- and mid-level clouds corresponding to a positive vorticity area near 5,820 m at 500 hPa is observed, and heavy rain accompanied by lightning is analyzed over the sea."
+   ],
+   "ja_parts": [
+    "② 東シナ海には500hPa5820m付近の正渦度域に対応して上中層雲を伴った厚い雲域が見られ、海上では発雷を伴って激しい雨を解析。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "③ 華北に500hPa5580m付近にトラフがあって東進。水蒸気画像では暗域を伴う。",
+   "en": [
+    "(3) A trough near 5,580 m at 500 hPa over North China is moving eastward.",
+    "It is accompanied by a dark area on water vapor imagery."
+   ],
+   "ja_parts": [
+    "③ 華北に500hPa5580m付近にトラフがあって東進。",
+    "水蒸気画像では暗域を伴う。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "④ 華北に500hPa5400m付近にトラフがあって東進。水蒸気画像では暗域を伴う。",
+   "en": [
+    "(4) Another trough near 5,400 m at 500 hPa over North China is also moving eastward.",
+    "It is accompanied by a dark area on water vapor imagery."
+   ],
+   "ja_parts": [
+    "④ 華北に500hPa5400m付近にトラフがあって東進。",
+    "水蒸気画像では暗域を伴う。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "２．主要じょう乱の予想根拠と防災事項を含む解説上の留意点",
+   "en": [
+    "2. Basis for Forecasting Major Disturbances and Discussion Points Including Disaster Prevention Considerations"
+   ],
+   "ja_parts": [
+    "２．主要じょう乱の予想根拠と防災事項を含む解説上の留意点"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "① 1項① の前線上では、1項② の正渦度域の接近に伴って、10日夜までには日本の南で低気圧が発生し、さらに、1項③ ④ のトラフが位相を合わせながら接近して、低気圧は11日にかけて発達しながら東北東進して日本のはるか東に達する。また、11日には日本海にシアーラインが顕在化する。低気圧や前線、シアーライン周辺では、大陸から張り出す高気圧との間で気圧の傾きが大きくなり、強風が吹き、波が高くなる。東～西日本や南西諸島では11日にかけて、強風やうねりを伴う高波に注意。",
+   "en": [
+    "(1) Along the front in Section 1(1), as the positive vorticity area in Section 1(2) approaches, a low-pressure system will form to the south of Japan by the night of the 10th; furthermore, as the troughs in Section 1(3) and (4) approach while coming into phase, the low will develop and move east-northeastward through the 11th, reaching far east of Japan.",
+    "In addition, a shear line will become prominent over the Sea of Japan on the 11th.",
+    "Around the low, the front, and the shear line, the pressure gradient will steepen between them and the high pressure extending from the continent, causing strong winds to blow and waves to become high.",
+    "In eastern to western Japan and the Nansei Islands, watch for strong winds and high waves accompanied by swell through the 11th."
+   ],
+   "ja_parts": [
+    "① 1項① の前線上では、1項② の正渦度域の接近に伴って、10日夜までには日本の南で低気圧が発生し、さらに、1項③ ④ のトラフが位相を合わせながら接近して、低気圧は11日にかけて発達しながら東北東進して日本のはるか東に達する。",
+    "また、11日には日本海にシアーラインが顕在化する。",
+    "低気圧や前線、シアーライン周辺では、大陸から張り出す高気圧との間で気圧の傾きが大きくなり、強風が吹き、波が高くなる。",
+    "東～西日本や南西諸島では11日にかけて、強風やうねりを伴う高波に注意。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "② 2項① の前線に向かって850hPa相当温位330K以上の暖かく湿った空気が流れ込む。大気の状態が不安定となり、雷を伴って激しい雨の降る所がある。前線に近い南西諸島や伊豆諸島では11日にかけて、大雨、落雷、突風に注意。日本海のシアーライン周辺でも11日は、落雷、突風、急な強い雨に留意。",
+   "en": [
+    "(2) Warm, moist air with an equivalent potential temperature of 330 K or higher at 850 hPa will flow into the front in Section 2(1).",
+    "The atmosphere will become unstable, and heavy rain accompanied by thunder will fall in some places.",
+    "In the Nansei Islands and the Izu Islands near the front, watch for heavy rain, lightning strikes, and gusty winds through the 11th.",
+    "Around the shear line over the Sea of Japan on the 11th, also pay attention to lightning strikes, gusty winds, and sudden downpours."
+   ],
+   "ja_parts": [
+    "② 2項① の前線に向かって850hPa相当温位330K以上の暖かく湿った空気が流れ込む。",
+    "大気の状態が不安定となり、雷を伴って激しい雨の降る所がある。",
+    "前線に近い南西諸島や伊豆諸島では11日にかけて、大雨、落雷、突風に注意。",
+    "日本海のシアーライン周辺でも11日は、落雷、突風、急な強い雨に留意。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "③ 12日は、2項① の低気圧や前線が日本から遠ざかり、大陸の高気圧が張り出して、北日本では西高東低の気圧配置となる。西日本を中心に晴れる所があるが、500hPa5400m付近のトラフが北・東日本に接近するため、2項② のシアーラインを中心として北・東日本の日本海側では降水域が広がる見込み。また、高気圧縁辺に位置する沖縄では、湿った東寄りの風が流れ込むため雨の降る所が多い。また、引き続きうねりを伴った高波に注意。",
+   "en": [
+    "(3) On the 12th, the low-pressure system and front in Section 2(1) will move away from Japan, high pressure over the continent will ridge outward, and northern Japan will come under a winter-type pressure pattern (west-high, east-low).",
+    "Although sunny conditions are expected mainly in western Japan, as the trough near 5,400 m at 500 hPa approaches northern and eastern Japan, precipitation areas are expected to expand over the Sea of Japan side of northern and eastern Japan, centered on the shear line in Section 2(2).",
+    "Furthermore, in Okinawa, located on the periphery of the anticyclone, moist easterly winds will flow in, resulting in rain across many areas.",
+    "Also, continue to watch for high waves accompanied by swell."
+   ],
+   "ja_parts": [
+    "③ 12日は、2項① の低気圧や前線が日本から遠ざかり、大陸の高気圧が張り出して、北日本では西高東低の気圧配置となる。",
+    "西日本を中心に晴れる所があるが、500hPa5400m付近のトラフが北・東日本に接近するため、2項② のシアーラインを中心として北・東日本の日本海側では降水域が広がる見込み。",
+    "また、高気圧縁辺に位置する沖縄では、湿った東寄りの風が流れ込むため雨の降る所が多い。",
+    "また、引き続きうねりを伴った高波に注意。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "３．数値予報資料解釈上の留意点",
+   "en": [
+    "3. Notes on Interpretation of Numerical Weather Prediction Guidance"
+   ],
+   "ja_parts": [
+    "３．数値予報資料解釈上の留意点"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "総観場はGSMを基本、量的予想や降水分布はMSMやLFMも参考。",
+   "en": [
+    "The synoptic field is primarily based on the GSM, while MSM and LFM are also referenced for quantitative forecasts and precipitation distribution."
+   ],
+   "ja_parts": [
+    "総観場はGSMを基本、量的予想や降水分布はMSMやLFMも参考。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "４．防災関連事項",
+   "en": [
+    "4. Disaster Prevention Considerations"
+   ],
+   "ja_parts": [
+    "４．防災関連事項"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "[量的予報等] ① 雨量(06時からの24時間)：多い（100 ㎜以上）ところはない。② 波浪(明日まで)：九州北部4、東北・関東・伊豆諸島・北陸・近畿・中国・沖縄3m。",
+   "en": [
+    "[Quantitative Forecasts, etc.] (1) Precipitation (24 hours from 06:00): No areas with heavy rain (100 mm or more).",
+    "(2) Wave heights (through tomorrow): 4 m in northern Kyushu; 3 m in Tohoku, Kanto, the Izu Islands, Hokuriku, Kinki, Chugoku, and Okinawa."
+   ],
+   "ja_parts": [
+    "[量的予報等] ① 雨量(06時からの24時間)：多い（100 ㎜以上）ところはない。",
+    "② 波浪(明日まで)：九州北部4、東北・関東・伊豆諸島・北陸・近畿・中国・沖縄3m。"
+   ]
+  },
+  {
+   "heading": true,
+   "ja": "５．全般気象解説情報発表の有無",
+   "en": [
+    "5. Issuance Status of General Weather Discussion Information"
+   ],
+   "ja_parts": [
+    "５．全般気象解説情報発表の有無"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "発表予定はない。",
+   "en": [
+    "There is no plan to issue this information."
+   ],
+   "ja_parts": [
+    "発表予定はない。"
+   ]
+  },
+  {
+   "heading": false,
+   "ja": "（注）量的な予報については、今後の状況により変化する場合がありますので、注意報・警報や全般気象情報等に記述する数値を利用願います。",
+   "en": [
+    "(Note) Quantitative forecasts are subject to change depending on future developments; please refer to the numerical values stated in weather advisories, warnings, and general weather info bulletins."
+   ],
+   "ja_parts": [
+    "（注）量的な予報については、今後の状況により変化する場合がありますので、注意報・警報や全般気象情報等に記述する数値を利用願います。"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "east-northeastward",
+   "pos": "副詞",
+   "ipa": "/ˌiːst.nɔːrθˈiːst.wərd/",
+   "ja": "東北東へ",
+   "ex": "the low will develop and move east-northeastward",
+   "exja": "低気圧は発達しながら東北東進して"
+  },
+  {
+   "w": "shear line",
+   "pos": "名詞句",
+   "ipa": "/ˈʃɪr ˌlaɪn/",
+   "ja": "シアーライン（風のシアーの集中帯）",
+   "ex": "a shear line will become prominent over the Sea of Japan",
+   "exja": "日本海にシアーラインが顕在化する"
+  },
+  {
+   "w": "prominent",
+   "pos": "形容詞",
+   "ipa": "/ˈprɑː.mə.nənt/",
+   "ja": "顕著な、顕在化した",
+   "ex": "a shear line will become prominent",
+   "exja": "シアーラインが顕在化する"
+  },
+  {
+   "w": "pressure gradient",
+   "pos": "名詞句",
+   "ipa": "/ˈprɛʃ.ər ˈɡreɪ.di.ənt/",
+   "ja": "気圧の傾き、気圧傾度",
+   "ex": "the pressure gradient will steepen",
+   "exja": "気圧の傾きが大きくなり"
+  },
+  {
+   "w": "steepen",
+   "pos": "動詞",
+   "ipa": "/ˈstiː.pən/",
+   "ja": "（傾きなどが）急になる、大きくなる",
+   "ex": "the pressure gradient will steepen",
+   "exja": "気圧の傾きが大きくなり"
+  },
+  {
+   "w": "swell",
+   "pos": "名詞",
+   "ipa": "/swɛl/",
+   "ja": "うねり",
+   "ex": "high waves accompanied by swell",
+   "exja": "うねりを伴う高波"
+  },
+  {
+   "w": "equivalent potential temperature",
+   "pos": "名詞句",
+   "ipa": "/ɪˈkwɪv.ə.lənt pəˈtɛn.ʃəl ˈtɛm.prə.tʃər/",
+   "ja": "相当温位",
+   "ex": "equivalent potential temperature of 330 K or higher",
+   "exja": "相当温位330K以上の"
+  },
+  {
+   "w": "unstable",
+   "pos": "形容詞",
+   "ipa": "/ʌnˈsteɪ.bəl/",
+   "ja": "不安定な",
+   "ex": "The atmosphere will become unstable",
+   "exja": "大気の状態が不安定となり"
+  },
+  {
+   "w": "lightning strike",
+   "pos": "名詞句",
+   "ipa": "/ˈlaɪt.nɪŋ ˌstraɪk/",
+   "ja": "落雷",
+   "ex": "watch for heavy rain, lightning strikes, and gusty winds",
+   "exja": "大雨、落雷、突風に注意"
+  },
+  {
+   "w": "gusty winds",
+   "pos": "名詞句",
+   "ipa": "/ˈɡʌs.ti wɪndz/",
+   "ja": "突風",
+   "ex": "watch for heavy rain, lightning strikes, and gusty winds",
+   "exja": "大雨、落雷、突風に注意"
+  },
+  {
+   "w": "sudden downpour",
+   "pos": "名詞句",
+   "ipa": "/ˈsʌd.ən ˈdaʊn.pɔːr/",
+   "ja": "急な強い雨",
+   "ex": "pay attention to lightning strikes, gusty winds, and sudden downpours",
+   "exja": "落雷、突風、急な強い雨に留意"
+  },
+  {
+   "w": "ridge outward",
+   "pos": "動詞句",
+   "ipa": "/rɪdʒ ˈaʊt.wərd/",
+   "ja": "（高気圧が）張り出す",
+   "ex": "high pressure over the continent will ridge outward",
+   "exja": "大陸の高気圧が張り出して"
+  },
+  {
+   "w": "winter-type pressure pattern",
+   "pos": "名詞句",
+   "ipa": "/ˈwɪn.tər taɪp ˈprɛʃ.ər ˈpæt̬.ɚn/",
+   "ja": "西高東低の気圧配置（冬型の気圧配置）",
+   "ex": "northern Japan will come under a winter-type pressure pattern",
+   "exja": "北日本では西高東低の気圧配置となる"
+  },
+  {
+   "w": "periphery",
+   "pos": "名詞",
+   "ipa": "/pəˈrɪf.ɚ.i/",
+   "ja": "縁辺、外縁部",
+   "ex": "located on the periphery of the anticyclone",
+   "exja": "高気圧縁辺に位置する"
+  },
+  {
+   "w": "trough",
+   "pos": "名詞",
+   "ipa": "/trɔːf/",
+   "ja": "気圧の谷、トラフ",
+   "ex": "A trough near 5,580 m at 500 hPa over North China",
+   "exja": "華北に500hPa5580m付近にトラフがあって"
+  },
+  {
+   "w": "positive vorticity",
+   "pos": "名詞句",
+   "ipa": "/ˈpɑː.zə.tɪv vɔːrˈtɪs.ə.t̬i/",
+   "ja": "正渦度",
+   "ex": "corresponding to a positive vorticity area",
+   "exja": "正渦度域に対応して"
+  },
+  {
+   "w": "water vapor imagery",
+   "pos": "名詞句",
+   "ipa": "/ˈwɑː.t̬ɚ ˈveɪ.pɚ ˈɪm.ɪ.dʒər.i/",
+   "ja": "水蒸気画像",
+   "ex": "accompanied by a dark area on water vapor imagery",
+   "exja": "水蒸気画像では暗域を伴う"
+  },
+  {
+   "w": "dark area",
+   "pos": "名詞句",
+   "ipa": "/dɑːrk ˈɛr.i.ə/",
+   "ja": "暗域（水蒸気画像上の乾燥域）",
+   "ex": "accompanied by a dark area on water vapor imagery",
+   "exja": "水蒸気画像では暗域を伴う"
+  },
+  {
+   "w": "come into phase",
+   "pos": "動詞句",
+   "ipa": "/kʌm ˈɪn.tuː feɪz/",
+   "ja": "位相がそろう、位相を合わせる",
+   "ex": "as the troughs approach while coming into phase",
+   "exja": "トラフが位相を合わせながら接近して"
+  },
+  {
+   "w": "synoptic field",
+   "pos": "名詞句",
+   "ipa": "/sɪˈnɑːp.tɪk fiːld/",
+   "ja": "総観場",
+   "ex": "The synoptic field is primarily based on the GSM",
+   "exja": "総観場はGSMを基本"
+  },
+  {
+   "w": "quantitative forecast",
+   "pos": "名詞句",
+   "ipa": "/ˈkwɑːn.t̬ə.teɪ.t̬ɪv ˈfɔːr.kæst/",
+   "ja": "量的予想",
+   "ex": "MSM and LFM are also referenced for quantitative forecasts",
+   "exja": "量的予想や降水分布はMSMやLFMも参考"
+  },
+  {
+   "w": "precipitation distribution",
+   "pos": "名詞句",
+   "ipa": "/prɪˌsɪp.əˈteɪ.ʃən ˌdɪs.trəˈbjuː.ʃən/",
+   "ja": "降水分布",
+   "ex": "quantitative forecasts and precipitation distribution",
+   "exja": "量的予想や降水分布"
+  },
+  {
+   "w": "weather advisory",
+   "pos": "名詞句",
+   "ipa": "/ˈwɛð.ər ædˈvaɪ.zɚ.i/",
+   "ja": "気象注意報",
+   "ex": "stated in weather advisories, warnings, and general weather info bulletins",
+   "exja": "注意報・警報や全般気象情報等に記述する"
+  },
+  {
+   "w": "weather warning",
+   "pos": "名詞句",
+   "ipa": "/ˈwɛð.ər ˈwɔːr.nɪŋ/",
+   "ja": "気象警報",
+   "ex": "stated in weather advisories, warnings, and general weather info bulletins",
+   "exja": "注意報・警報や全般気象情報等に記述する"
+  },
+  {
+   "w": "wave height",
+   "pos": "名詞句",
+   "ipa": "/weɪv haɪt/",
+   "ja": "波高、波浪",
+   "ex": "Wave heights (through tomorrow): 4 m in northern Kyushu",
+   "exja": "波浪(明日まで)：九州北部4"
+  }
+ ],
+ "legend": [
+  [
+   "実況",
+   "解析時点の状況（analysis）"
+  ],
+  [
+   "FT12〜FT48",
+   "12〜48時間先の予想（forecast time）"
+  ],
+  [
+   "kt",
+   "ノット（knots）。風速の単位"
+  ],
+  [
+   "前線記号の黒塗り",
+   "FT24"
+  ],
+  [
+   "白抜き",
+   "FT48"
+  ],
+  [
+   "破線",
+   "地上のシアーライン"
+  ]
+ ],
+ "ja_mismatch": [
+  "（注）量的な予報については、今後の状況により変化する場合があ"
+ ],
+ "times": [
+  0.0,
+  2.11,
+  7.79,
+  12.06,
+  31.41,
+  39.54,
+  43.47,
+  52.2,
+  56.12,
+  64.32,
+  88.23,
+  93.74,
+  106.14,
+  114.93,
+  126.81,
+  133.45,
+  142.09,
+  150.99,
+  166.61,
+  188.43,
+  198.48,
+  202.82,
+  207.51,
+  218.37,
+  221.51,
+  233.27,
+  244.55,
+  249.12,
+  251.94
+ ],
+ "vtimes": [
+  [
+   0.0,
+   4.43
+  ],
+  [
+   4.73,
+   9.19
+  ],
+  [
+   9.49,
+   12.83
+  ],
+  [
+   13.13,
+   16.55
+  ],
+  [
+   16.85,
+   20.11
+  ],
+  [
+   20.41,
+   23.57
+  ],
+  [
+   23.87,
+   30.58
+  ],
+  [
+   30.88,
+   34.39
+  ],
+  [
+   34.69,
+   39.69
+  ],
+  [
+   39.99,
+   44.82
+  ],
+  [
+   45.12,
+   51.0
+  ],
+  [
+   51.3,
+   55.85
+  ],
+  [
+   56.15,
+   61.83
+  ],
+  [
+   62.13,
+   66.3
+  ],
+  [
+   66.6,
+   73.72
+  ],
+  [
+   74.02,
+   78.7
+  ],
+  [
+   79.0,
+   84.11
+  ],
+  [
+   84.41,
+   89.0
+  ],
+  [
+   89.3,
+   93.24
+  ],
+  [
+   93.54,
+   98.56
+  ],
+  [
+   98.86,
+   105.16
+  ],
+  [
+   105.46,
+   111.12
+  ],
+  [
+   111.42,
+   118.15
+  ],
+  [
+   118.45,
+   124.95
+  ],
+  [
+   125.25,
+   130.48
+  ]
+ ]
+}
