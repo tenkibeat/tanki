@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短期予報解説 12/20 15:40 英語</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm forecast-desk study sheet
+   IDEA: JMA forecast discussion you can listen to while flipping to the chart
+   PICTURE: the surface chart tab; the reading tab is the working thing
+   COLOUR and TYPE: white sheet, ink, sea blue English, warning red for the live sentence; Archivo + Noto Sans JP
+   LAYOUT: sticky title + tabs on top, one reading column, sticky player at bottom */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8ebf0);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#e3e6eb,#252b35);--blue:light-dark(#0b4f8a,#7fb6ea);--red:light-dark(#c1121f,#ff6b72);--hl:light-dark(#fff1c2,#3a3112);--card:light-dark(#f5f7fa,#171c24);--ok:light-dark(#2f7a4a,#6fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-top:5px solid var(--ink);border-bottom:1px solid var(--line)}
+.ht{padding:8px 0 0}.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.arc{flex:none;font:600 14px "Noto Sans JP",sans-serif;color:var(--blue);text-decoration:none;padding:8px 0}
+h1{font:800 18px/1.25 Archivo,"Noto Sans JP",sans-serif;font-stretch:105%;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{color:var(--mute);font-size:13px;margin:2px 0 0}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:6px}
+.tab{all:unset;cursor:pointer;text-align:center;font:600 15px "Noto Sans JP",sans-serif;color:var(--mute);min-height:40px;line-height:40px;border-bottom:3px solid transparent}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.tab:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.panel{display:none;padding-top:14px}.panel.on{display:block}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}.mbar{display:flex;align-items:center;gap:6px;padding:6px 0 7px}.mbar[hidden]{display:none}.seg{flex:1;display:grid;grid-template-columns:1.35fr 1fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}.seg button{all:unset;cursor:pointer;text-align:center;font:500 12.5px/30px "Noto Sans JP",sans-serif;color:var(--mute);white-space:nowrap}.seg button+button{border-left:1px solid var(--line)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.auto{flex:none;height:32px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 12px "Noto Sans JP",sans-serif;white-space:nowrap}.auto[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.seg button:focus-visible,.auto:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.pill{font:500 14px "Noto Sans JP",sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h2{font:700 17px/1.45 "Noto Sans JP",sans-serif;margin:26px 0 4px;padding-top:12px;border-top:2px solid var(--ink)}
+.h-en{display:block;font:600 15px/1.4 Archivo,sans-serif;color:var(--blue);margin-bottom:4px}
+.ja{margin:14px 0 4px}
+.en{margin:0 0 6px;font:17px/1.7 Archivo,sans-serif;color:var(--blue)}
+.s{cursor:pointer;border-radius:3px;transition:background .2s}
+.s.on{background:var(--hl);color:var(--ink);box-shadow:-3px 0 0 var(--red)}
+.rv{font:500 13px "Noto Sans JP",sans-serif;min-height:36px;padding:0 12px;border-radius:18px;border:1px dashed var(--line);background:none;color:var(--blue);margin:2px 0 8px;display:none}
+body.m-en .ja:not(.show),body.m-ja .en:not(.show),body.m-ja .h-en:not(.show){display:none}
+body.m-en .rv.for-ja,body.m-ja .rv.for-en{display:inline-block}
+.note{font-size:13px;color:var(--mute);margin:26px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.note a{color:var(--blue)}
+.chart{border:1px solid var(--line);border-radius:6px;overflow:auto;background:#fff;-webkit-overflow-scrolling:touch}
+.chart img{display:block;width:100%;height:auto}
+.chart.big img{width:220%;max-width:none}
+.leg{list-style:none;padding:0;margin:14px 0 0}
+.leg li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.leg b{font:700 15px Archivo,"Noto Sans JP",sans-serif}
+.back{margin-top:16px}
+input[type=search]{width:100%;font:16px "Noto Sans JP",sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:10px}
+.cnt{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute);margin:6px 0 4px}
+.cnt button{all:unset;cursor:pointer;color:var(--blue);font-size:13px;padding:8px 0}
+.v{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.v.done .vw{color:var(--ok)}
+.vw{font:700 18px/1.3 Archivo,sans-serif;color:var(--blue)}
+.vm{font-size:13px;color:var(--mute)}
+.vb{grid-column:1/-1}
+.vb.hide{display:none}
+.vj{font-size:15px}.vx{font:15px/1.5 Archivo,sans-serif;margin-top:2px}.vxj{font-size:13px;color:var(--mute)}
+.vbtn{display:flex;gap:8px;grid-row:1/3;grid-column:2;align-items:start}
+.say,.got{height:44px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 13px "Noto Sans JP",sans-serif}
+.say{width:44px;display:grid;place-items:center;color:var(--blue)}
+.say.play{background:var(--blue);color:var(--bg);border-color:var(--blue)}
+.got{padding:0 12px}
+.v.done .got{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.flash .v{cursor:pointer}
+.empty{color:var(--mute);padding:20px 0;text-align:center}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);padding:8px max(4vw,12px) calc(8px + env(safe-area-inset-bottom))}
+.bi{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.bb{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center}
+.play-m{width:54px;height:54px;background:var(--red);border-color:var(--red);color:#fff}
+.prog{flex:1;font:500 13px Archivo,"Noto Sans JP",sans-serif;color:var(--mute);display:flex;flex-direction:column;gap:4px}#pt{white-space:nowrap}#pt b{color:var(--ink);font-weight:600}.now{position:relative;max-width:720px;margin:0 auto 6px;font:15px/22px Archivo,sans-serif;height:22px;overflow:hidden}.now:empty{display:none}.now .tx{white-space:normal}.now i{font-style:normal;color:var(--blue);opacity:.75}.now i.d{color:var(--ink);opacity:1}.jp{border-radius:3px;transition:background .2s}.jp.jon{background:light-dark(#e3eef9,#16283b);box-shadow:0 0 0 2px light-dark(#e3eef9,#16283b)}.sep{width:1px;align-self:stretch;background:var(--line);margin:0 2px}.here{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(110px + env(safe-area-inset-bottom));z-index:7;font:600 14px "Noto Sans JP",Archivo,sans-serif;min-height:40px;padding:0 16px;border-radius:20px;border:0;background:var(--ink);color:var(--bg);box-shadow:0 4px 14px rgba(0,0,0,.2)}.here[hidden]{display:none}
+.track{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--red)}
+select{font:500 15px Archivo,sans-serif;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 8px}
+button{cursor:pointer}button:disabled{opacity:.35;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.s{transition:none}}
+</style>
+</head>
+<body class="m-both">
+<header><div class="wrap">
+<div class="ht"><div class="top"><h1>短期予報解説　12/20 15:40</h1><a class="arc" href="../../archive.html">バックナンバー</a></div></div>
+<nav class="tabs" role="tablist">
+<button class="tab" role="tab" data-t="read" aria-selected="true">対訳</button>
+<button class="tab" role="tab" data-t="chart" aria-selected="false">解説図</button>
+<button class="tab" role="tab" data-t="vocab" aria-selected="false" id="vtab">単語帳</button>
+</nav>
+<div class="mbar" id="mbar">
+<div class="seg" id="modes" role="group" aria-label="表示">
+<button data-m="both" aria-pressed="true">日英どちらも</button><button data-m="en" aria-pressed="false">英語</button><button data-m="ja" aria-pressed="false">日本語</button>
+</div>
+<button class="auto" id="autoB" aria-pressed="false">自動スクロール</button>
+</div>
+</div></header>
+<div class="wrap">
+<section class="panel on" id="p-read">
+<p class="sub">JMA Short-Range Forecast Discussion No. 1 — issued 15:40 JST, 20 December 2026</p>
+<main id="body"></main>
+<p class="note">原文：短期予報解説資料1　2026年12月20日15時40分発表　気象庁（<a href="https://www.data.jma.go.jp/yoho/data/jishin/kaisetsu_tanki_latest.pdf">気象庁</a>）。英訳・単語：Gemini（gemini-3.8-flash）。音声：Kokoro（af_heart）。<span id="noaudio"></span></p>
+</section>
+<section class="panel" id="p-chart">
+<div class="pills"><button class="pill" id="zoomB" aria-pressed="false">拡大（横スクロール）</button></div>
+<div class="chart" id="chartBox"><img src="chart.jpg" alt="主要じょう乱解説図"></div>
+<ul class="leg" id="leg"></ul>
+<button class="pill back" id="toRead">読んでいる文に戻る</button>
+</section>
+<section class="panel" id="p-vocab">
+<input type="search" id="q" placeholder="単語・意味で検索" aria-label="単語を検索">
+<div class="pills">
+<button class="pill" id="flashB" aria-pressed="false">フラッシュカード</button>
+<button class="pill" id="todoB" aria-pressed="false">未習得だけ</button>
+</div>
+<div class="cnt"><span id="cnt"></span><button id="reset">チェックをリセット</button></div>
+<div id="vlist"></div>
+</section>
+</div>
+<button class="here" id="here" hidden></button>
+<div class="bar"><div class="now" id="now" aria-live="off"></div><div class="bi">
+<button class="bb" id="prev" aria-label="前の文"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+<button class="bb play-m" id="play" aria-label="再生"><svg id="pi" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></button>
+<button class="bb" id="next" aria-label="次の文"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+<div class="prog"><span id="pt">英文をタップでそこから再生</span><div class="track"><i id="pb"></i></div></div>
+<select id="rate" aria-label="速さ"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1.0×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select>
+</div></div>
+<script>
+{
+const D={"vocab": [{"w": "cold vortex", "pos": "名詞句", "ipa": "/koʊld ˈvɔːrtɛks/", "ja": "寒冷渦", "ex": "The cold vortex that brought snowfall and snowstorms to northern Japan has moved east of Kamchatka.", "exja": "北日本に降雪と風雪をもたらした寒冷渦がカムチャツカの東に抜けた。"}, {"w": "snowstorm", "pos": "名詞", "ipa": "/ˈsnoʊstɔːrm/", "ja": "風雪、吹雪", "ex": "The cold vortex brought snowfall and snowstorms to northern Japan.", "exja": "寒冷渦が北日本に降雪と風雪をもたらした。"}, {"w": "lightning", "pos": "名詞", "ipa": "/ˈlaɪtnɪŋ/", "ja": "発雷、雷", "ex": "Lightning has been detected.", "exja": "発雷を検知。"}, {"w": "trough", "pos": "名詞", "ipa": "/trɔːf/", "ja": "トラフ、気圧の谷", "ex": "A large-scale trough is located over central and southern China and is moving eastward.", "exja": "スケールの大きなトラフが華中や華南にあり東進。"}, {"w": "pressure gradient", "pos": "名詞句", "ipa": "/ˈprɛʃər ˈɡreɪdiənt/", "ja": "気圧の傾き（傾度）", "ex": "the pressure gradient is steep to the north of the front", "exja": "前線の北側で気圧の傾きが大きい"}, {"w": "rough", "pos": "形容詞", "ipa": "/rʌf/", "ja": "（海が）しけている、波が荒い", "ex": "the sea is rough, including in northern Japan", "exja": "北日本を含めて、海はしけている"}, {"w": "upward motion", "pos": "名詞句", "ipa": "/ˈʌpwərd ˈmoʊʃən/", "ja": "上昇流、上昇運動", "ex": "coupled with the region of upward motion ahead of the trough", "exja": "トラフ前面の上昇流域と結びついて"}, {"w": "precipitation area", "pos": "名詞句", "ipa": "/prɪˌsɪpɪˈteɪʃən ˈɛriə/", "ja": "降水域", "ex": "the precipitation area on the north side of the low on the front is expanding.", "exja": "前線上の低気圧の北側の降水域が拡大。"}, {"w": "trough of low pressure", "pos": "名詞句", "ipa": "/trɔːf əv loʊ ˈprɛʃər/", "ja": "気圧の谷", "ex": "A low will develop in the trough of low pressure that has been moving westward across the western Sea of Japan.", "exja": "日本海西部を西進してきた気圧の谷で低気圧が発生する。"}, {"w": "gale-force wind", "pos": "名詞句", "ipa": "/ˈɡeɪl fɔːrs wɪnd/", "ja": "暴風", "ex": "Be on high alert for gale-force winds in the northern Kyushu region on the 21st.", "exja": "九州北部地方では21日は暴風に警戒。"}, {"w": "high wave", "pos": "名詞句", "ipa": "/haɪ weɪv/", "ja": "高波", "ex": "Be on high alert for high waves in the Okinawa region on the 20th.", "exja": "沖縄地方では20日は高波に警戒。"}, {"w": "swell", "pos": "名詞", "ipa": "/swɛl/", "ja": "うねり", "ex": "continue to watch for high waves accompanied by swells on the 22nd.", "exja": "22日もうねりを伴う高波に注意。"}, {"w": "indistinct", "pos": "形容詞", "ipa": "/ˌɪndɪˈstɪŋkt/", "ja": "不明瞭な", "ex": "the low accompanied by upper-level cold air will become indistinct on the afternoon of the 21st", "exja": "上空に寒気を伴う低気圧は21日午後には不明瞭となる"}, {"w": "outrun", "pos": "動詞", "ipa": "/aʊtˈrʌn/", "ja": "～に先行する、～より速く進む", "ex": "as the upper trough outruns it", "exja": "トラフが先行して"}, {"w": "unstable", "pos": "形容詞", "ipa": "/ʌnˈsteɪbəl/", "ja": "不安定な", "ex": "the atmosphere will become extremely unstable", "exja": "大気の状態が非常に不安定"}, {"w": "lightning strike", "pos": "名詞句", "ipa": "/ˈlaɪtnɪŋ straɪk/", "ja": "落雷", "ex": "watch for lightning strikes, gusty winds, and sudden heavy rain", "exja": "落雷、突風、急な強い雨に注意"}, {"w": "gusty wind", "pos": "名詞句", "ipa": "/ˈɡʌsti wɪnd/", "ja": "突風", "ex": "watch for lightning strikes, gusty winds, and sudden heavy rain", "exja": "落雷、突風、急な強い雨に注意"}, {"w": "tornado", "pos": "名詞", "ipa": "/tɔːrˈneɪdoʊ/", "ja": "竜巻", "ex": "also be alert to violent gusts such as tornadoes through the 21st.", "exja": "竜巻などの激しい突風にも注意。"}, {"w": "sediment-related disaster", "pos": "名詞句", "ipa": "/ˈsɛdəmənt rɪˈleɪtɪd dɪˈzæstər/", "ja": "土砂災害", "ex": "be alert to or on high alert for sediment-related disasters through the 21st.", "exja": "21日にかけて土砂災害に注意・警戒。"}, {"w": "heavy snowfall", "pos": "名詞句", "ipa": "/ˈhɛvi ˈsnoʊfɔːl/", "ja": "大雪", "ex": "leading to heavy snowfall in some places.", "exja": "大雪となる所がある。"}, {"w": "traffic disruption", "pos": "名詞句", "ipa": "/ˈtræfɪk dɪsˈrʌpʃən/", "ja": "交通障害", "ex": "be alert to or on high alert for traffic disruptions due to heavy snowfall", "exja": "大雪による交通障害に注意・警戒"}, {"w": "snow accretion", "pos": "名詞句", "ipa": "/snoʊ əˈkriːʃən/", "ja": "着雪", "ex": "and watch for snow accretion through the 21st.", "exja": "着雪に注意。"}, {"w": "precipitation intensity", "pos": "名詞句", "ipa": "/prɪˌsɪpɪˈteɪʃən ɪnˈtɛnsəti/", "ja": "降水強度", "ex": "Because there is uncertainty in precipitation intensity and precipitation amounts", "exja": "降水強度や降水量に不確かさがあるため"}, {"w": "snow accumulation", "pos": "名詞句", "ipa": "/snoʊ əˌkjuːmjəˈleɪʃən/", "ja": "積雪", "ex": "amounts that affect snow accumulation and its rate of increase", "exja": "積雪やその増加に影響する"}, {"w": "hail", "pos": "名詞", "ipa": "/heɪl/", "ja": "降ひょう、雹", "ex": "watch for lightning strikes, gusty winds, and hail.", "exja": "落雷、突風、降ひょうに注意。"}, {"w": "avalanche", "pos": "名詞", "ipa": "/ˈævəlænʃ/", "ja": "なだれ（雪崩）", "ex": "watch for snow accretion and avalanches.", "exja": "着雪やなだれに注意。"}, {"w": "synoptic field", "pos": "名詞句", "ipa": "/sɪˈnɑːptɪk fiːld/", "ja": "総観場", "ex": "The synoptic field is primarily based on the GSM", "exja": "総観場はGSMを基本"}, {"w": "quantitative forecast", "pos": "名詞句", "ipa": "/ˈkwɑːntəteɪtɪv ˈfɔːrkæst/", "ja": "量的予想、量的予報", "ex": "quantitative forecasts and precipitation distribution also refer to the MSM and LFM.", "exja": "量的予想や降水分布はMSMやLFMも参考。"}], "legend": [["実況", "解析時点の状況（analysis）"], ["FT12〜FT48", "12〜48時間先の予想（forecast time）"], ["kt", "ノット（knots）。風速の単位"], ["破線", "地上のシアーライン"], ["前線記号の黒塗り", "FT24"], ["前線記号の白抜き", "FT48"]], "secs": [{"h": true, "ja": "１．実況上の着目点", "en": ["1. Focus Points in the Current Weather Conditions"], "jp": ["１．実況上の着目点"]}, {"h": false, "ja": "① 北日本に降雪と風雪をもたらした寒冷渦がカムチャツカの東に抜け、北日本の風も峠を越えて降雪も弱まる傾向。", "en": ["(1) The cold vortex that brought snowfall and snowstorms to northern Japan has moved east of Kamchatka, and the winds in northern Japan have peaked, with snowfall also showing a weakening trend."], "jp": ["① 北日本に降雪と風雪をもたらした寒冷渦がカムチャツカの東に抜け、北日本の風も峠を越えて降雪も弱まる傾向。"]}, {"h": false, "ja": "② 前線上の低気圧が紀伊半島沖を東北東に進んでいる。沖縄地方近海を南下中の前線付近では激しい雨を解析。発雷を検知。", "en": ["(2) A low on the front is moving east-northeastward off the Kii Peninsula.", "Heavy rain has been analyzed near the front moving south through waters adjacent to the Okinawa region.", "Lightning has been detected."], "jp": ["② 前線上の低気圧が紀伊半島沖を東北東に進んでいる。", "沖縄地方近海を南下中の前線付近では激しい雨を解析。", "発雷を検知。"]}, {"h": false, "ja": "③ スケールの大きなトラフが華中や華南にあり東進。この影響で大陸の高気圧が日本海～南シナ海に張り出している。② の低気圧は特段の発達はないが、北側の下層寒気との間で強化された前線の北側で気圧の傾きが大きく、南西諸島や西～東日本の広い範囲で風が強く、① の北日本を含めて、海はしけている。また、トラフ前面の上昇流域と結びついて、前線上の低気圧の北側の降水域が拡大。", "en": ["(3) A large-scale trough is located over central and southern China and is moving eastward.", "Under its influence, continental high pressure is extending toward the Sea of Japan and the South China Sea.", "Although the low in (2) is not undergoing significant development, the pressure gradient is steep to the north of the front, which has been intensified against lower-level cold air to its north, causing strong winds across the Nansei Islands and widespread areas of western to eastern Japan, and the sea is rough, including in northern Japan from (1).", "In addition, coupled with the region of upward motion ahead of the trough, the precipitation area on the north side of the low on the front is expanding."], "jp": ["③ スケールの大きなトラフが華中や華南にあり東進。", "この影響で大陸の高気圧が日本海～南シナ海に張り出している。", "② の低気圧は特段の発達はないが、北側の下層寒気との間で強化された前線の北側で気圧の傾きが大きく、南西諸島や西～東日本の広い範囲で風が強く、① の北日本を含めて、海はしけている。", "また、トラフ前面の上昇流域と結びついて、前線上の低気圧の北側の降水域が拡大。"]}, {"h": true, "ja": "２．主要じょう乱の予想根拠と防災事項を含む解説上の留意点", "en": ["2. Basis for Major Disturbance Forecasts and Key Points for Discussion Including Disaster Prevention"], "jp": ["２．主要じょう乱の予想根拠と防災事項を含む解説上の留意点"]}, {"h": false, "ja": "① 500hPa 5520mで-30℃以下の寒気をもつ黄海～黄河下流域のトラフが21日明け方には対馬近海に到達。日本海西部を西進してきた気圧の谷で低気圧が発生する。1項③ の前線北側で風が20日は強く、非常に強い所があるが、低気圧発生により21日は周辺で風が非常に強く吹く。九州北部地方では21日は暴風に警戒。沖縄地方では20日は、伊豆諸島では21日にかけて高波に警戒。全国的に21日にかけて強風と高波に、東日本と沖縄地方では22日もうねりを伴う高波に注意。", "en": ["(1) A trough carrying cold air below -30°C at 500 hPa 5,520 m over the Yellow Sea to the lower Yellow River reaches will arrive near the Tsushima Strait by early morning on the 21st.", "A low will develop in the trough of low pressure that has been moving westward across the western Sea of Japan.", "Winds are strong on the 20th north of the front mentioned in Section 1 (3), with very strong winds in places, but due to the development of the low, winds will blow very strongly in surrounding areas on the 21st.", "Be on high alert for gale-force winds (storms) in the northern Kyushu region on the 21st.", "Be on high alert for high waves in the Okinawa region on the 20th, and in the Izu Islands through the 21st.", "Nationwide, be alert to strong winds and high waves through the 21st, and in eastern Japan and the Okinawa region, continue to watch for high waves accompanied by swells on the 22nd."], "jp": ["① 500hPa 5520mで-30℃以下の寒気をもつ黄海～黄河下流域のトラフが21日明け方には対馬近海に到達。", "日本海西部を西進してきた気圧の谷で低気圧が発生する。", "1項③ の前線北側で風が20日は強く、非常に強い所があるが、低気圧発生により21日は周辺で風が非常に強く吹く。", "九州北部地方では21日は暴風に警戒。", "沖縄地方では20日は、伊豆諸島では21日にかけて高波に警戒。", "全国的に21日にかけて強風と高波に、東日本と沖縄地方では22日もうねりを伴う高波に注意。"]}, {"h": false, "ja": "② ① の上空に寒気を伴う低気圧は21日午後にはトラフが先行して不明瞭となるが南東に連なる気圧の谷の周辺では大気の状態が非常に不安定。西日本では21日にかけて、落雷、突風、急な強い雨に注意。九州北部地方は21日にかけて、竜巻などの激しい突風にも注意。1項② の前線が通過する大東島地方も目先、落雷、竜巻などの激しい突風に注意。伊豆諸島では21日にかけて土砂災害に注意・警戒。", "en": ["(2) The low accompanied by upper-level cold air described in (1) will become indistinct on the afternoon of the 21st as the upper trough outruns it, but the atmosphere will become extremely unstable around the trough of low pressure extending toward the southeast.", "In western Japan, watch for lightning strikes, gusty winds, and sudden heavy rain through the 21st.", "In the northern Kyushu region, also be alert to violent gusts such as tornadoes through the 21st.", "In the Daitojima region, where the front mentioned in Section 1 (2) is passing, also watch for lightning strikes and violent gusts such as tornadoes for the immediate future.", "In the Izu Islands, be alert to or on high alert for sediment-related disasters through the 21st."], "jp": ["② ① の上空に寒気を伴う低気圧は21日午後にはトラフが先行して不明瞭となるが南東に連なる気圧の谷の周辺では大気の状態が非常に不安定。", "西日本では21日にかけて、落雷、突風、急な強い雨に注意。", "九州北部地方は21日にかけて、竜巻などの激しい突風にも注意。", "1項② の前線が通過する大東島地方も目先、落雷、竜巻などの激しい突風に注意。", "伊豆諸島では21日にかけて土砂災害に注意・警戒。"]}, {"h": false, "ja": "③ 1項② の前線上の低気圧の北側では21日にかけて山沿いを中心に降雪となり大雪となる所がある。東日本太平洋側では21日にかけて、大雪による交通障害に注意・警戒、着雪に注意。積雪やその増加に影響する降水強度や降水量に不確かさがあるため、降水の強まりの予想との差に留意。", "en": ["(3) North of the low on the front mentioned in Section 1 (2), precipitation will fall as snow mainly along mountain areas through the 21st, leading to heavy snowfall in some places.", "Along the Pacific side of eastern Japan, be alert to or on high alert for traffic disruptions due to heavy snowfall, and watch for snow accretion through the 21st.", "Because there is uncertainty in precipitation intensity and precipitation amounts that affect snow accumulation and its rate of increase, pay attention to potential differences from the forecasted intensification of precipitation."], "jp": ["③ 1項② の前線上の低気圧の北側では21日にかけて山沿いを中心に降雪となり大雪となる所がある。", "東日本太平洋側では21日にかけて、大雪による交通障害に注意・警戒、着雪に注意。", "積雪やその増加に影響する降水強度や降水量に不確かさがあるため、降水の強まりの予想との差に留意。"]}, {"h": false, "ja": "④ 22日は西～東日本を中心に、東西に連なる高気圧に覆われる。一方、500hPa 5340m付近と5100m付近のトラフに対応して、日本海とサハリン付近にそれぞれ低気圧が発生して東に進む。これらはトラフとの対応が悪く発達しないが、それぞれ南に連なる気圧の谷が北陸地方や北日本を通過し、大気の状態が不安定になる所や、北海道地方では寒気の流入が強まって降雪が強まる所がある。北陸地方や東北地方では22日は、落雷、突風、降ひょうに注意。北海道地方では22日は、着雪やなだれに注意。", "en": ["(4) On the 22nd, areas centered on western to eastern Japan will be covered by high pressure extending from east to west.", "Meanwhile, corresponding to troughs near 5,340 m and 5,100 m at 500 hPa, lows will develop over the Sea of Japan and near Sakhalin, respectively, and move eastward.", "Although these lows will not develop due to poor coupling with the upper troughs, troughs of low pressure extending south from each will pass through the Hokuriku region and northern Japan, causing the atmosphere to become unstable in places and cold air advection to strengthen in the Hokkaido region, resulting in intensifying snowfall in some areas.", "In the Hokuriku and Tohoku regions on the 22nd, watch for lightning strikes, gusty winds, and hail.", "In the Hokkaido region on the 22nd, watch for snow accretion and avalanches."], "jp": ["④ 22日は西～東日本を中心に、東西に連なる高気圧に覆われる。", "一方、500hPa 5340m付近と5100m付近のトラフに対応して、日本海とサハリン付近にそれぞれ低気圧が発生して東に進む。", "これらはトラフとの対応が悪く発達しないが、それぞれ南に連なる気圧の谷が北陸地方や北日本を通過し、大気の状態が不安定になる所や、北海道地方では寒気の流入が強まって降雪が強まる所がある。", "北陸地方や東北地方では22日は、落雷、突風、降ひょうに注意。", "北海道地方では22日は、着雪やなだれに注意。"]}, {"h": true, "ja": "３．数値予報資料解釈上の留意点", "en": ["3. Key Points in Interpreting Numerical Weather Prediction Guidance"], "jp": ["３．数値予報資料解釈上の留意点"]}, {"h": false, "ja": "総観場はGSMを基本、量的予想や降水分布はMSMやLFMも参考。", "en": ["The synoptic field is primarily based on the GSM; quantitative forecasts and precipitation distribution also refer to the MSM and LFM."], "jp": ["総観場はGSMを基本、量的予想や降水分布はMSMやLFMも参考。"]}, {"h": true, "ja": "４．防災関連事項", "en": ["4. Disaster Prevention Matters"], "jp": ["４．防災関連事項"]}, {"h": false, "ja": "[量的予報等] ① 雨量(18時からの24時間)：多い所（100mm以上）はない。② 降雪量(18時からの24時間)：北海道・東北・関東甲信20、東海15、中国10cm。③ 波浪(明日まで)：伊豆諸島・沖縄6、関東・近畿・中国・九州北部5、その他広い範囲で4～3m。", "en": ["[Quantitative Forecasts, etc.] (1) Precipitation (24 hours from 18:00): No areas with high amounts (100 mm or more). (2) Snowfall (24 hours from 18:00): Hokkaido, Tohoku, Kanto-Koshin 20; Tokai 15; Chugoku 10 cm. (3) Wave heights (through tomorrow): Izu Islands, Okinawa 6; Kanto, Kinki, Chugoku, Northern Kyushu 5; other broad areas 4 to 3 m."], "jp": ["[量的予報等] ① 雨量(18時からの24時間)：多い所（100mm以上）はない。② 降雪量(18時からの24時間)：北海道・東北・関東甲信20、東海15、中国10cm。③ 波浪(明日まで)：伊豆諸島・沖縄6、関東・近畿・中国・九州北部5、その他広い範囲で4～3m。"]}, {"h": true, "ja": "５．全般気象解説情報発表の有無", "en": ["5. Issuance Status of General Weather Information"], "jp": ["５．全般気象解説情報発表の有無"]}, {"h": false, "ja": "発表の予定はない。", "en": ["No issuance is scheduled."], "jp": ["発表の予定はない。"]}, {"h": false, "ja": "（注）量的な予報については、今後の状況により変化する場合がありますので、注意報・警報や全般気象情報等に記述する数値を利用願います。", "en": ["(Note) Quantitative forecasts may change depending on future conditions, so please use the values described in advisories, warnings, and general weather information."], "jp": ["（注）量的な予報については、今後の状況により変化する場合がありますので、注意報・警報や全般気象情報等に記述する数値を利用願います。"]}], "times": [0.0, 3.39, 16.26, 21.77, 28.87, 31.07, 37.54, 44.64, 67.41, 77.01, 84.33, 101.01, 107.99, 122.71, 129.18, 136.8, 149.69, 167.48, 174.22, 180.97, 192.53, 199.85, 212.59, 224.0, 239.41, 248.37, 263.75, 286.24, 293.62, 299.07, 303.57, 314.34, 316.97, 345.86, 349.66, 351.73], "vtimes": [[0.0, 7.69], [7.99, 13.65], [13.95, 17.1], [17.4, 24.04], [24.34, 28.83], [29.13, 33.09], [33.39, 38.39], [38.69, 45.08], [45.38, 53.88], [54.18, 61.29], [61.59, 67.53], [67.83, 73.75], [74.05, 81.69], [81.99, 85.25], [85.55, 89.69], [89.99, 95.44], [95.74, 101.09], [101.39, 107.35], [107.65, 115.51], [115.81, 119.87], [120.17, 126.92], [127.22, 131.71], [132.01, 139.53], [139.83, 145.53], [145.83, 150.11], [150.41, 154.35], [154.65, 159.67], [159.97, 168.34]], "audio": true};
+const T=D.times||[],VT=D.vtimes||[],HAS=!!D.audio;
+const A=new Audio(HAS?'audio.mp3':''),VA=new Audio(HAS?'vocab.mp3':'');
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* reading */
+const S=[];let h='';
+D.secs.forEach(x=>{
+  const s0=S.length;
+  const en=x.en.map(t=>{S.push(t);return `<span class="s" data-i="${S.length-1}">${esc(t)}</span>`}).join(' ');
+  const s1=S.length-1;
+  const jp=(x.jp&&x.jp.length===x.en.length)?x.jp.map((p,k)=>`<span class="jp" data-a="${s0+k}" data-b="${s0+k}">${esc(p)}</span>`).join(''):`<span class="jp" data-a="${s0}" data-b="${s1}">${esc(x.ja)}</span>`;
+  h+=x.h?`<h2>${jp}<span class="h-en">${en}</span></h2>`
+   :`<p class="ja">${jp}</p><button class="rv for-ja">和訳を見る</button><p class="en">${en}</p><button class="rv for-en">英訳を見る</button>`;
+});
+$('body').innerHTML=h;
+$('body').addEventListener('click',e=>{const b=e.target.closest('.rv');if(!b)return;const p=b.classList.contains('for-ja')?b.previousElementSibling:b.previousElementSibling;p.classList.toggle('show');b.textContent=p.classList.contains('show')?'隠す':(b.classList.contains('for-ja')?'和訳を見る':'英訳を見る')});
+const setMode=m=>{document.body.className='m-'+m;document.querySelectorAll('#modes [data-m]').forEach(p=>p.setAttribute('aria-pressed',p.dataset.m===m));document.querySelectorAll('.show').forEach(x=>x.classList.remove('show'));document.querySelectorAll('.rv').forEach(b=>b.textContent=b.classList.contains('for-ja')?'和訳を見る':'英訳を見る');ls.set('tk_mode',m)};
+document.querySelectorAll('#modes [data-m]').forEach(p=>p.onclick=()=>setMode(p.dataset.m));
+setMode(ls.get('tk_mode','both'));
+/* tabs */
+const pos={read:0,chart:0,vocab:0};let tab='read';
+const show=t=>{if(t===tab)return;pos[tab]=scrollY;tab=t;document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));$('mbar').hidden=t!=='read';
+  if(t==='read'&&!A.paused&&auto){spans[cur]&&spans[cur].scrollIntoView({block:'center'})}else scrollTo(0,pos[t]);where()};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.t));
+$('toRead').onclick=()=>{show('read');spans[cur]&&spans[cur].scrollIntoView({block:'center'})};
+/* chart */
+$('leg').innerHTML=D.legend.map(l=>`<li><b>${esc(l[0])}</b><span>${esc(l[1])}</span></li>`).join('');
+$('zoomB').onclick=e=>{const on=$('chartBox').classList.toggle('big');e.currentTarget.setAttribute('aria-pressed',on)};
+/* main audio */
+const spans=[...document.querySelectorAll('.s')];let cur=0,last=-1;
+let auto=!!ls.get('tk_auto',false);$('autoB').setAttribute('aria-pressed',auto);
+$('autoB').onclick=e=>{auto=!auto;e.currentTarget.setAttribute('aria-pressed',auto);ls.set('tk_auto',auto);if(auto&&!A.paused&&spans[last])spans[last].scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});where()};
+let rate=+ls.get('tk_rate',1);$('rate').value=String(rate);A.playbackRate=rate;
+if(!HAS){$('pt').textContent='この号の音声は保存期間（1か月）を過ぎました';['play','prev','next','rate'].forEach(i=>$(i).disabled=true)}
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const mark=i=>{if(i===last)return;last=i;spans.forEach(s=>s.classList.toggle('on',+s.dataset.i===i));if(auto&&tab==='read'&&!A.paused&&spans[i])spans[i].scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});$('pt').innerHTML=`<b>${i+1} / ${S.length}</b>`;jps.forEach(e=>e.classList.toggle('jon',i>=+e.dataset.a&&i<=+e.dataset.b));cap(i);where()};
+const jps=[...document.querySelectorAll('.jp')];
+let words=[],wlen=[],wdone=-1,wline=-1;
+const cap=i=>{const ws=S[i].split(/\s+/).filter(Boolean);$('now').innerHTML=`<div class="tx" id="tx">${ws.map(w=>`<i>${esc(w)}</i>`).join(' ')}</div>`;words=[...$('tx').children];let c=0;wlen=ws.map(w=>c+=w.length+1);wdone=-1;wline=-1;kara()};
+const where=()=>{const h=$('here');const el=spans[last];if(tab!=='read'||last<0||!el||(A.paused&&!A.currentTime)){h.hidden=true;return}const r=el.getBoundingClientRect(),top=document.querySelector('header').getBoundingClientRect().bottom,bot=document.querySelector('.bar').getBoundingClientRect().top;if(r.bottom<top+4){h.textContent=`↑ 読み上げ中（${last+1}/${S.length}）`;h.hidden=false}else if(r.top>bot-4){h.textContent=`↓ 読み上げ中（${last+1}/${S.length}）`;h.hidden=false}else h.hidden=true};
+let wq=0;addEventListener('scroll',()=>{if(wq)return;wq=requestAnimationFrame(()=>{wq=0;where()})},{passive:true});addEventListener('resize',where);
+$('here').onclick=()=>{spans[last]&&spans[last].scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'})};
+const idx=t=>{let i=0;while(i+1<T.length&&T[i+1]<=t+0.05)i++;return i};
+A.ontimeupdate=()=>{if(A.seeking)return;cur=idx(A.currentTime);mark(cur);$('pb').style.width=(A.duration?A.currentTime/A.duration*100:0)+'%'};
+const icon=p=>{$('pi').innerHTML=p?'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>':'<path d="M7 4v16l13-8z"/>';$('play').setAttribute('aria-label',p?'一時停止':'再生')};
+A.onplay=()=>{icon(true);VA.pause();loop()};A.onpause=A.onended=()=>icon(false);
+let raf=0;const kara=()=>{const tx=$('tx');if(!tx||last<0||!words.length)return;const st=T[last],en=last+1<T.length?T[last+1]-0.45:(A.duration||st+5);const f=Math.max(0,Math.min(1,(A.currentTime-st)/Math.max(0.3,en-st)));const tot=wlen[wlen.length-1];let k=0;while(k<wlen.length-1&&wlen[k]<=f*tot)k++;if(f<=0.001)k=-1;else if(f>=0.999)k=words.length-1;if(k!==wdone){words.forEach((w,j)=>w.classList.toggle('d',j<=k));wdone=k}const cur=words[Math.max(0,Math.min(words.length-1,k+1))]||words[0];const top=cur.offsetTop;if(top!==wline){tx.style.transform=`translateY(${-top}px)`;wline=top}};
+const loop=()=>{cancelAnimationFrame(raf);const step=()=>{kara();if(!A.paused)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+const seek=t=>{if(A.readyState>=1)A.currentTime=t;else A.addEventListener('loadedmetadata',()=>{A.currentTime=t},{once:true})};
+const go=i=>{i=Math.max(0,Math.min(S.length-1,i));seek(T[i]);cur=i;last=-1;mark(i);A.play().catch(()=>{})};
+$('play').onclick=()=>A.paused?A.play().catch(()=>{}):A.pause();
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+spans.forEach(s=>s.onclick=()=>go(+s.dataset.i));
+$('rate').onchange=e=>{rate=+e.target.value;A.playbackRate=rate;
+ls.set('tk_rate',rate)};
+/* vocab */
+let done=new Set(ls.get('tk_learned',[])),flash=false,todo=false,vEnd=0,vBtn=null;
+const spk='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9zM16 8a5 5 0 0 1 0 8l-1-1.4a3.3 3.3 0 0 0 0-5.2zM18.5 5a9 9 0 0 1 0 14l-1-1.4a7.2 7.2 0 0 0 0-11.2z"/></svg>';
+$('vtab').textContent=`単語帳（${D.vocab.length}）`;
+const renderV=()=>{const q=$('q').value.trim().toLowerCase();
+  const list=D.vocab.map((v,i)=>({v,i})).filter(({v})=>(!todo||!done.has(v.w))&&(!q||(v.w+v.ja+v.ex).toLowerCase().includes(q)));
+  $('vlist').className=flash?'flash':'';
+  $('vlist').innerHTML=list.length?list.map(({v,i})=>`<div class="v${done.has(v.w)?' done':''}" data-i="${i}"><div class="vw">${esc(v.w)}</div><div class="vbtn"><button class="say" data-i="${i}" aria-label="${esc(v.w)}の発音">${spk}</button><button class="got" data-i="${i}">${done.has(v.w)?'覚えた✓':'覚えた'}</button></div><div class="vm">${esc(v.pos)} · ${esc(v.ipa)}</div><div class="vb${flash?' hide':''}"><div class="vj">${esc(v.ja)}</div><div class="vx">${esc(v.ex)}</div><div class="vxj">${esc(v.exja)}</div></div></div>`).join(''):'<p class="empty">該当する単語はありません</p>';
+  $('cnt').textContent=`${D.vocab.length}語中 ${D.vocab.filter(v=>done.has(v.w)).length}語 覚えた`};
+$('vlist').addEventListener('click',e=>{
+  const s=e.target.closest('.say'),g=e.target.closest('.got'),c=e.target.closest('.v');
+  if(s){if(!HAS)return;const i=+s.dataset.i;A.pause();if(vBtn)vBtn.classList.remove('play');if(vBtn===s&&!VA.paused){VA.pause();vBtn=null;return}vBtn=s;s.classList.add('play');VA.currentTime=VT[i][0];vEnd=VT[i][1];VA.play().catch(()=>{});return}
+  if(g){const w=D.vocab[+g.dataset.i].w;done.has(w)?done.delete(w):done.add(w);ls.set('tk_learned',[...done]);renderV();return}
+  if(c&&flash)c.querySelector('.vb').classList.toggle('hide')});
+VA.ontimeupdate=()=>{if(VA.currentTime>=vEnd){VA.pause()}};
+VA.onpause=()=>{if(vBtn){vBtn.classList.remove('play');vBtn=null}};
+$('q').oninput=renderV;
+$('flashB').onclick=e=>{flash=!flash;e.currentTarget.setAttribute('aria-pressed',flash);renderV()};
+$('todoB').onclick=e=>{todo=!todo;e.currentTarget.setAttribute('aria-pressed',todo);renderV()};
+$('reset').onclick=()=>{done.clear();ls.set('tk_learned',[]);renderV()};
+renderV();
+}
+</script>
+</body>
+</html>
